@@ -2023,7 +2023,7 @@ body::before { background:
 /* ===== Landing craft (2026-12): calmer type, motion, and cards ===== */
 :root {
     --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --font-display: 'Zilla Slab', Georgia, 'Times New Roman', serif;
 }
 
 body {
