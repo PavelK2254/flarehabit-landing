@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>FlareHabit heading font preview (internal)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;0,8..60,800&display=swap">
+    <link id="preview-font-stylesheet" rel="stylesheet" href="">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <style>
+        .font-preview-banner {
+            font-family: var(--font-body, 'DM Sans', sans-serif);
+            font-size: 0.8125rem;
+            text-align: center;
+            padding: 10px 16px;
+            background: #eaf6f3;
+            color: #005e53;
+            border-bottom: 1px solid rgba(0, 94, 83, 0.12);
+        }
+        .font-preview-banner strong { font-weight: 700; }
+        body.font-preview-active .hero-p0 h1,
+        body.font-preview-active .section-header h2 {
+            font-family: var(--preview-display-font) !important;
+        }
+    </style>
+</head>
+<body class="font-preview-active">
+    <p class="font-preview-banner" id="preview-label">Heading preview: loading…</p>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="/" aria-label="FlareHabit home">
+                <img src="assets/icons/apple-touch-icon.png" alt="" width="36" height="36">
+                <span>FlareHabit</span>
+            </a>
+            <a class="header-cta" href="https://play.google.com/store/apps/details?id=com.flarehabit.app" target="_blank" rel="noopener">Get it on Google Play</a>
+        </div>
+    </header>
+    <main>
+    <section class="hero hero-p0" aria-labelledby="hero-title">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-lead">Android goal planner</p>
+                    <h1 id="hero-title">I know what I want, but not what to do today.</h1>
+                    <p class="tagline">Write a goal in your own words. FlareHabit breaks it into stages and lists today’s actions on your dashboard.</p>
+                    <p class="goal-examples" aria-label="Example goals">Examples: Read 12 books · Save for a trip · Learn Spanish · Run 5K</p>
+                    <div class="store-buttons">
+                        <a href="https://play.google.com/store/apps/details?id=com.flarehabit.app" target="_blank" rel="noopener" class="store-btn">
+                            <img src="assets/images/googleplay_button.webp" alt="Get it on Google Play" class="store-button-img" width="168" height="56">
+                        </a>
+                    </div>
+                    <p class="store-note">For Android.</p>
+                </div>
+                <div class="hero-visual">
+                    <div class="phone-pair">
+                        <div class="phone back">
+                            <img src="assets/images/p0-goal-read-12-books.webp" alt="" width="720" height="1020" loading="eager">
+                        </div>
+                        <div class="phone front">
+                            <img src="assets/images/p0-dashboard-today.webp" alt="" width="720" height="1360" loading="eager">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+    <script>
+        var PREVIEW_FONTS = {
+            'source-serif-4': {
+                label: 'Source Serif 4 (current PR default)',
+                family: "'Source Serif 4', Georgia, serif",
+                href: 'https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;0,8..60,800&display=swap'
+            },
+            'fraunces': {
+                label: 'Fraunces',
+                family: "'Fraunces', Georgia, serif",
+                href: 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&display=swap'
+            },
+            'libre-baskerville': {
+                label: 'Libre Baskerville',
+                family: "'Libre Baskerville', Georgia, serif",
+                href: 'https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap'
+            },
+            'dm-serif': {
+                label: 'DM Serif Display',
+                family: "'DM Serif Display', Georgia, serif",
+                href: 'https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap'
+            }
+        };
+        (function () {
+            var params = new URLSearchParams(window.location.search);
+            var slug = params.get('font') || 'source-serif-4';
+            var cfg = PREVIEW_FONTS[slug];
+            if (!cfg) {
+                document.getElementById('preview-label').textContent = 'Unknown font slug. Try ?font=fraunces, libre-baskerville, or dm-serif';
+                slug = 'source-serif-4';
+                cfg = PREVIEW_FONTS[slug];
+            }
+            document.documentElement.style.setProperty('--preview-display-font', cfg.family);
+            var link = document.getElementById('preview-font-stylesheet');
+            if (slug !== 'source-serif-4') {
+                link.href = cfg.href;
+            }
+            document.getElementById('preview-label').innerHTML = 'Internal heading preview: <strong>' + cfg.label + '</strong> (<code>?font=' + slug + '</code>) — not linked from the live site.';
+        })();
+    </script>
+</body>
+</html>
