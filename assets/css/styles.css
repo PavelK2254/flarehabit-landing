@@ -2019,3 +2019,177 @@ body::before { background:
     padding-top: 1.5rem;
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
+
+/* ===== Landing craft (2026-12): calmer type, motion, and cards ===== */
+:root {
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Zilla Slab', Georgia, 'Times New Roman', serif;
+}
+
+body {
+    font-family: var(--font-body);
+    background: #fafaf9;
+    background-attachment: scroll;
+}
+
+body::before {
+    opacity: 0.55;
+}
+
+body > .site-header,
+body > main,
+body > .footer {
+    position: relative;
+    z-index: 1;
+}
+
+.hero.hero-p0::before,
+.hero.hero-p0::after {
+    animation: none;
+    opacity: 0.35;
+}
+
+.features::after {
+    animation: none;
+}
+
+h1, h2, h3,
+.section-header h2,
+.story-step h3,
+.principles .feature-card h3,
+.download-cta h2,
+.faq-content h1,
+.faq-content h2 {
+    font-family: var(--font-display);
+    font-weight: 700;
+}
+
+.hero-p0 h1 {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    color: var(--text-dark);
+    animation: none;
+}
+
+.hero-p0 .tagline {
+    animation: none;
+}
+
+.hero-lead {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--brand-teal);
+    margin: 0 0 12px;
+    letter-spacing: 0.01em;
+}
+
+.goal-examples {
+    margin: 0 0 28px;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    max-width: 520px;
+}
+
+.step-kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--brand-teal);
+}
+
+.step-kicker .step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    border-radius: 50%;
+    background: var(--brand-teal);
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-family: var(--font-body);
+}
+
+.story-step .step-text > .step-num,
+.story-step .step-label {
+    display: none;
+}
+
+.story-step h3 {
+    font-weight: 700;
+}
+
+.principles .features-grid {
+    gap: 20px;
+}
+
+.principles .feature-card {
+    text-align: left;
+    padding: 28px 24px;
+    background: #fff;
+    backdrop-filter: none;
+    border: 1px solid rgba(0, 94, 83, 0.12);
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    overflow: visible;
+}
+
+.principles .feature-card::before,
+.principles .feature-card::after {
+    content: none;
+    display: none;
+}
+
+.principles .feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 60, 52, 0.08);
+    border-color: rgba(0, 94, 83, 0.22);
+    background: #fff;
+}
+
+.principles .feature-icon {
+    margin: 0 0 14px;
+    width: 48px;
+    height: 48px;
+}
+
+.principles .feature-card:hover .feature-icon {
+    transform: none;
+    filter: none;
+}
+
+.download-cta::before,
+.download-cta::after {
+    animation: none;
+}
+
+.download-cta {
+    background: var(--brand-mint);
+}
+
+.any-goal {
+    background: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero::before,
+    .hero::after,
+    .features::after,
+    .download-cta::before,
+    .download-cta::after {
+        animation: none !important;
+    }
+
+    .feature-card,
+    .feature-card:hover,
+    .principles .feature-card:hover {
+        transform: none !important;
+        transition: none !important;
+    }
+}
