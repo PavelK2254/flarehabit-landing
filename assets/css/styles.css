@@ -2193,3 +2193,321 @@ h1, h2, h3,
         transition: none !important;
     }
 }
+
+/* ===== Option A hero + unified Stitch bezels (v1 asset pack) ===== */
+.phone.phone-bezel {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.phone.phone-bezel img {
+    filter: drop-shadow(0 24px 60px rgba(0, 60, 52, 0.18));
+}
+
+.hero.hero-option-a {
+    min-height: 0;
+    padding: 24px 20px 48px;
+    text-align: left;
+    background: #fafaf9;
+    overflow: visible;
+}
+
+.hero.hero-option-a::before,
+.hero.hero-option-a::after {
+    content: none;
+    display: none;
+}
+
+.hero-dark-card {
+    position: relative;
+    border-radius: 36px;
+    overflow: hidden;
+    background: radial-gradient(115% 88% at 72% 8%, #00564b 0%, #003b34 38%, #06231f 72%, #121316 100%);
+    box-shadow:
+        0 28px 72px rgba(6, 35, 31, 0.22),
+        0 8px 24px rgba(0, 0, 0, 0.12),
+        inset 0 0 0 1px rgba(80, 227, 194, 0.16);
+    color: #ffffff;
+    padding: clamp(32px, 5vw, 56px) clamp(24px, 4vw, 48px) 0;
+}
+
+.hero-dark-card::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 42%;
+    background: linear-gradient(180deg, transparent 0%, rgba(6, 18, 16, 0.55) 72%, rgba(6, 18, 16, 0.85) 100%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.hero-dark-card .hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.2fr);
+    gap: clamp(28px, 3.5vw, 48px);
+    align-items: end;
+    max-width: none;
+    margin: 0;
+    padding-bottom: 0;
+}
+
+.hero-option-a .hero-copy {
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+    max-width: 560px;
+    padding-bottom: clamp(28px, 4vw, 48px);
+}
+
+.hero-option-a .hero-lead {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255, 255, 255, 0.92);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 6px 14px 6px 10px;
+    margin-bottom: 20px;
+}
+
+.hero-lead-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #50e3c2;
+    flex-shrink: 0;
+}
+
+.hero-option-a h1 {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    color: #fff;
+    font-size: clamp(2rem, 4.2vw, 3.5rem);
+    letter-spacing: -1.2px;
+    margin-bottom: 20px;
+    line-height: 1.12;
+    animation: none;
+}
+
+.hero-option-a .tagline {
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 520px;
+    margin: 0 0 24px;
+    font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+}
+
+.hero-option-a .goal-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 28px;
+    padding: 0;
+    list-style: none;
+}
+
+.hero-option-a .goal-chips li {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    padding: 8px 14px;
+}
+
+.hero-option-a .store-buttons {
+    justify-content: flex-start;
+    margin-top: 0;
+}
+
+.hero-option-a .store-note {
+    color: rgba(255, 255, 255, 0.72);
+    text-align: left;
+}
+
+.hero-option-a .hero-visual {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: clamp(24px, 2.4vw, 32px);
+    min-width: 0;
+    max-width: 100%;
+    min-height: 0;
+    padding-bottom: 0;
+    align-self: end;
+}
+
+.hero-option-a .hero-phone {
+    width: min(368px, 56%);
+    height: auto;
+    flex: 0 1 auto;
+    max-width: calc(54% - 16px);
+    display: block;
+    filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.35));
+}
+
+.hero-option-a .hero-cat {
+    width: min(352px, 58%);
+    height: auto;
+    flex: 0 1 auto;
+    max-width: calc(46% - 16px);
+    align-self: flex-end;
+    margin-bottom: 0;
+    display: block;
+    pointer-events: none;
+}
+
+.goal-strip .phone img {
+    aspect-ratio: 740 / 1379;
+    object-fit: contain;
+    object-position: top center;
+}
+
+.how .phone-pair {
+    height: clamp(520px, 52vw, 680px);
+}
+
+.how .phone-pair .phone.front {
+    top: 38%;
+}
+
+.how .story-step:first-of-type .step-visual {
+    margin-bottom: 8px;
+}
+
+@media (min-width: 901px) {
+    .hero-option-a h1 {
+        font-size: clamp(2rem, 3.6vw, 3.15rem);
+    }
+
+    .hero-dark-card {
+        padding: clamp(24px, 3.2vw, 36px) clamp(24px, 4vw, 48px) 0;
+    }
+
+    .hero-option-a .hero-copy {
+        align-self: end;
+        padding-bottom: clamp(28px, 3.2vw, 36px);
+    }
+
+    .hero-option-a .hero-visual {
+        align-self: end;
+        gap: clamp(24px, 2.2vw, 32px);
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-dark-card .hero-grid {
+        grid-template-columns: 1fr;
+        padding-bottom: 0;
+    }
+
+    .hero-option-a {
+        padding: 12px 0 32px;
+        overflow-x: clip;
+    }
+
+    .hero-option-a .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero-dark-card {
+        border-radius: 28px;
+        padding: 24px 18px 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .hero-option-a .hero-copy {
+        max-width: none;
+        padding-bottom: 20px;
+    }
+
+    .hero-option-a .hero-visual {
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-end;
+        gap: 24px;
+        min-height: auto;
+        margin-top: 4px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .hero-option-a .hero-phone {
+        width: min(168px, 43vw);
+        max-width: none;
+    }
+
+    .hero-option-a .hero-cat {
+        width: min(132px, 36vw);
+        max-width: none;
+    }
+
+    .hero-option-a .store-buttons {
+        justify-content: center;
+    }
+
+    .hero-option-a .store-note {
+        text-align: center;
+    }
+
+    .how .phone-pair {
+        height: clamp(580px, 172vw, 720px);
+    }
+
+    .how .story-step:first-of-type {
+        margin-bottom: 88px;
+    }
+
+    .how .phone-pair .phone {
+        width: 64%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-dark-card {
+        border-radius: 24px;
+        padding: 22px 16px 0;
+    }
+
+    .hero-option-a h1 {
+        font-size: 1.85rem;
+        line-height: 1.15;
+    }
+
+    .hero-option-a .tagline {
+        font-size: 1rem;
+    }
+
+    .hero-option-a .goal-chips li {
+        font-size: 0.8rem;
+        padding: 6px 11px;
+    }
+
+    .hero-option-a .hero-visual {
+        gap: 24px;
+        padding-bottom: 0;
+    }
+
+    .hero-option-a .hero-phone {
+        width: min(158px, 42vw);
+    }
+
+    .hero-option-a .hero-cat {
+        width: min(120px, 34vw);
+    }
+
+    .how .phone-pair {
+        height: clamp(600px, 178vw, 740px);
+    }
+}
