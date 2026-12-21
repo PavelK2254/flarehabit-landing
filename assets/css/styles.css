@@ -2248,9 +2248,9 @@ h1, h2, h3,
     position: relative;
     z-index: 1;
     display: grid;
-    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
-    gap: clamp(32px, 4vw, 56px);
-    align-items: center;
+    grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.2fr);
+    gap: clamp(28px, 3.5vw, 48px);
+    align-items: end;
     max-width: none;
     margin: 0;
     padding-bottom: 0;
@@ -2346,19 +2346,19 @@ h1, h2, h3,
 }
 
 .hero-option-a .hero-phone {
-    width: min(268px, 42%);
+    width: min(368px, 56%);
     height: auto;
     flex: 0 1 auto;
-    max-width: calc(50% - 12px);
+    max-width: calc(54% - 16px);
     display: block;
     filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.35));
 }
 
 .hero-option-a .hero-cat {
-    width: min(248px, 40%);
+    width: min(352px, 58%);
     height: auto;
     flex: 0 1 auto;
-    max-width: calc(50% - 12px);
+    max-width: calc(46% - 16px);
     align-self: flex-end;
     margin-bottom: 0;
     display: block;
@@ -2386,6 +2386,21 @@ h1, h2, h3,
 @media (min-width: 901px) {
     .hero-option-a h1 {
         font-size: clamp(2rem, 3.6vw, 3.15rem);
+    }
+
+    .hero-dark-card {
+        padding: clamp(24px, 3.2vw, 36px) clamp(24px, 4vw, 48px) 0;
+    }
+
+    .hero-option-a .hero-copy {
+        align-self: end;
+        padding-bottom: clamp(28px, 3.2vw, 36px);
+    }
+
+    .hero-option-a .hero-visual {
+        align-self: end;
+        gap: clamp(24px, 2.2vw, 32px);
+        width: 100%;
     }
 }
 
@@ -2481,7 +2496,7 @@ h1, h2, h3,
 
     .hero-option-a .hero-visual {
         gap: 24px;
-        padding-bottom: 10px;
+        padding-bottom: 0;
     }
 
     .hero-option-a .hero-phone {
